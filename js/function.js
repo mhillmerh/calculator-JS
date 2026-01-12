@@ -33,8 +33,7 @@ const teclado = document.addEventListener("keydown", event => {
     if(event.key === "Escape"){
         clean();
         return;
-    }
-     
+    }    
 })
 
 //Funcion agregar numero
